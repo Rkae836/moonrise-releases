@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "version": "1.0.0-rc1",
+  "minecraft": "1.21.11",
+  "fabric": "0.19.5",
+  "mod": {
+    "url": "https://github.com/Rkae836/moonrise-releases/releases/download/v1.0.0-rc1/Moonrise-protected-external-dependencies-candidate.jar",
+    "size": 211597352,
+    "sha256": "208aa57cb47e8213e617ea8d92beb5b59b3356ac47611aa7da9f6b3c69497fe2",
+    "signerSha256": "58d54b2eff07e1c34fcfa9a84b61b2f6c05f704433d826ed604457af6c020b25"
+  },
+  "dependencies": [
+    {
+      "name": "voicechat-fabric-1.21.11-2.6.22.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/CN53keBo/voicechat-fabric-1.21.11-2.6.22.jar",
+      "size": 5591115,
+      "sha1": "d607bc579bb5e0488a539ed87e62e91f10d38376",
+      "sha512": "dab29df8577b220e1c2ad97b784c5acb837501c8ba42d83205c085f44b4a6df75bce2477b8c2c7905285d248fd2d195b3dc77f169cb11a226dc2965e23f5859a"
+    },
+    {
+      "name": "sodium-fabric-0.8.14+mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/rkdTcxoT/sodium-fabric-0.8.14%2Bmc1.21.11.jar",
+      "size": 1909150,
+      "sha1": "4a8733fe544168068d12fa94b2ab03e6c0c7bf91",
+      "sha512": "04c43f9e8534b87a52c42ffd51b0e344d4ef92dc9cc52da33d13af6a18bf74b05380d2027f1e0db982698d0aff274c42741c1e21b313b0cd75ed3af005fc98d9"
+    },
+    {
+      "name": "language-reload-1.7.7+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/rJRsdV10/language-reload-1.7.7%2B1.21.11.jar",
+      "size": 77177,
+      "sha1": "eb4bca721845c31d76e5105f3161ccad2d7ec57e",
+      "sha512": "9524eac303b875382fabba4ae15e70408c668daa3ed9ffbee2a538b57c55e890a178d36899cfc369c20c8f19a7aaa6b07b8f5dd83f346ed5e78122bcb3b20198"
+    },
+    {
+      "name": "fast-ip-ping-v1.0.11-mc1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9mtu0sUO/versions/E3Ei5xUe/fast-ip-ping-v1.0.11-mc1.21.11-fabric.jar",
+      "size": 10200,
+      "sha1": "f40159e00187cdd12653f460dc9cd1bdf18d0ba5",
+      "sha512": "968f7196f88e795502a2c7f9ba2beca7dbcaf52d86a96bf0d4d701c7bf50613c673ccd5ec9ef4e16bcdbf9e3eb5789709007c63bf9ac1ec6f34d1965182dfcc9"
+    },
+    {
+      "name": "fabric-api-0.141.6+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+      "size": 2426039,
+      "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+      "sha512": "852d3682c4f353fd0ca86546af8578513e8bcf628377fa9d49c556bc59c5024c69ab56c92fc6dfba11fed19e4316a3f5636e7e07fd3d96f7043b531aef59b637"
+    },
+    {
+      "name": "baritone-api-fabric-1.17.0.jar",
+      "url": "https://github.com/cabaletta/baritone/releases/download/v1.17.0/baritone-api-fabric-1.17.0.jar",
+      "size": 4813299,
+      "sha1": "553bf1f57179e7d765a6131659b62b4c865ed47e",
+      "sha256": "a1646893c2a6338ea6bf1a3bdecf2cd743ede61e31a4324bd79a82f3d03360f9"
+    }
+  ]
+}
